@@ -1,8 +1,9 @@
-task = []
-completedTask = []
+task = [] 
+# completedTask = [] originally used for the completed task function, will be deleted if not needed
 Incompleted_tasks = []
 new_id = 1
 Level = ["high","medium","low"]
+
 point_counter = 0
 def ad1d_task():
     '''This function basically takes the following values and adds to a dictionary, and from there I basically used 
@@ -44,34 +45,50 @@ def ad1d_task():
         "Completed": False
         
     }
+    
     task.append(To_Do)
     Incompleted_tasks.append(To_Do)
     print("Task added!")
     new_id+=1
 def completeTask():
-    global point_counter
     '''Completing task function where it basically gives the tasks at hand and basically you mark one off by typing the id
-    What works is setting the completion to True, and adding to the points, and also getting rid of the assignment. 
+        What works is setting the completion to True, and adding to the points, and also getting rid of the assignment. 
+    '''
+    global point_counter
     
-     WHAT NEEDS TO BE FIXED:
-     So when you do remove it the id still gets stored as it came in from which we are going to have to fix. Once that is done this function should be complete
-      
-        '''
     print(task)
     com_task = int(input("The tasks you have are given above, would you like to mark one off? (1: yes, 0:no): "))
     if com_task == 1:
-        choose = int(input("Choose the task (1-9999999)to complete:"))
-        task[choose-1]['Completed'] = True
-        point_counter +=1
+        choose = int(input("Choose From the task ID to mark completed assignment:"))
+        if len(task) == 0:
+            print("No assignment was created!")
+            return
+        for t in task:
+            if t['id'] == choose and t['Completed'] == False :
+                t['Completed'] = True
+                point_counter +=1
+                Incompleted_tasks.remove(t)
+                break
+            elif t['Completed'] == True and t['id'] == choose:
+                print("Assignment has already been completed.")
+                break
+        else:
+            print("ID Does not exist")
+            
+    
 
-    task.pop(choose-1)
-
-def view_Task():
+def Show_Task():
     '''This is not done because we need to sort based on priority level so High comes first Medium second then low last.'''
     print(task)
+
 def viewPoints():
     '''View points just takes the amount of points the user has accumulated'''
     print(f"currently you have {point_counter} point/points")
+
+def incomplete_Tasks():
+    '''This is not done because we need to sort based on priority level so High comes first Medium second then low last.'''
+    print("Incomplete tasks: ")
+    print(Incompleted_tasks)
 def main():
     '''This is the main menu where the user whill choose his options, we still need to add a couple more like Recommend Task, View Points,Reward Point System to the main
     menu. '''
@@ -95,11 +112,14 @@ def main():
         elif (action == 1):
             ad1d_task()
         elif (action == 4):
-            view_Task()
+            Show_Task()
         elif (action == 3):
             completeTask()
         elif (action == 8):
             viewPoints()
+        elif (action == 5):
+            incomplete_Tasks()
+        
 
 main()
 
