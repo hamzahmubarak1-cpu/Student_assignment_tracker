@@ -75,19 +75,28 @@ def completeTask():
         else:
             print("ID Does not exist")
             
-    
+def IndexFun(x):
+    '''what happens here is that it will look into the list name level and essentially search the index for the priority level at that key, we already set a list for the priority level 
+    which was ordered in descending order. So all this doing is finding the index of each word and assigns them an index to be sorted in the Show_task/Incompleted task functions. The .lower() was used as a precautionary to make
+    sure every word was case sensitive'''
+    return Level.index(x['Priority'].lower())
 
 def Show_Task():
-    '''This is not done because we need to sort based on priority level so High comes first Medium second then low last.'''
+    '''So the show task is basically returning the list based on the priority level. Got stuck for a while trying to think of an algorthim and searched up on w3schools 
+    basically key=lenFun is another parameter for sort and is where you can set a specific ordering based on a different function you used, similar to reverse=True'''
+    task.sort(key=IndexFun)
     print(task)
+    viewPoints()
 
 def viewPoints():
     '''View points just takes the amount of points the user has accumulated'''
     print(f"currently you have {point_counter} point/points")
 
 def incomplete_Tasks():
-    '''This is not done because we need to sort based on priority level so High comes first Medium second then low last.'''
+    '''This function follows the same core idea as the Show_Task function and just recycles the same idea where it just takes the Incompleted tasks and sorts them by priority level 
+    and uses the len'''
     print("Incomplete tasks: ")
+    Incompleted_tasks.sort(key=IndexFun)
     print(Incompleted_tasks)
 def main():
     '''This is the main menu where the user whill choose his options, we still need to add a couple more like Recommend Task, View Points,Reward Point System to the main
