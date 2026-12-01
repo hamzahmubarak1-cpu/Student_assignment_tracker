@@ -1,0 +1,279 @@
+For expected input:
+
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 1
+Enter your task: Calculus
+Enter course: Math
+Enter Month (MM): 09
+Enter Day (DD): 20
+Enter Year (YYYY): 2026
+Enter priority Level (High, Medium, Low): Medium
+Task added!
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 1
+Enter your task: Physics
+Enter course: Science
+Enter Month (MM): 09
+Enter Day (DD): 30
+Enter Year (YYYY): 2026
+Enter priority Level (High, Medium, Low): High
+Task added!
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 4
+ID 2 | Physics | Science | Due 09/30/2026 | High | Unfinished
+ID 1 | Calculus | Math | Due 09/20/2026 | Medium | Unfinished
+currently you have 0 point/points
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 3
+ID 2 | Physics | Science | Due 09/30/2026 | High | Unfinished
+ID 1 | Calculus | Math | Due 09/20/2026 | Medium | Unfinished
+currently you have 0 point/points
+Mark a task completed? (1: yes, 0: no): 1
+Choose a task ID: 1
+Assignment completed! You earned 1 point.
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 7
+Recommended task:
+ID 2 | Physics | Science | Due 09/30/2026 | High | Unfinished
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 8
+currently you have 1 point/points
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 5
+Incomplete tasks: 
+ID 2 | Physics | Science | Due 09/30/2026 | High | Unfinished
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 6
+ID 2 | Physics | Science | Due 09/30/2026 | High | Unfinished
+ID 1 | Calculus | Math | Due 09/20/2026 | Medium | Finished
+currently you have 1 point/points
+Choose a task ID: 1
+1. Task   2. Course   3. Due Date   4. Priority
+Choose a field to edit: 1
+Enter new Task: Calculus II
+Task updated!
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 4
+ID 2 | Physics | Science | Due 09/30/2026 | High | Unfinished
+ID 1 | Calculus II | Math | Due 09/20/2026 | Medium | Finished
+currently you have 1 point/points
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 8
+currently you have 1 point/points
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 9
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+INVALID TEST CASES
+
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 0
+Invalid entry. Enter a whole number from 1 to 9.
+Choose an action: Hey
+Invalid entry. Enter a whole number from 1 to 9.
+Choose an action: 1
+Enter your task: Math
+Enter course: Calculus
+Enter Month (MM): -5
+Invalid entry. Enter a whole number from 1 to 12.
+Enter Month (MM): 09
+Enter Day (DD): 20
+Enter Year (YYYY): 2008
+Invalid entry. Enter a whole number from 2026 to 2100.
+Enter Year (YYYY): 2026
+Enter priority Level (High, Medium, Low): Crazy
+Invalid priority. Enter again: High
+Task added!
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 9
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+UNUSUAL TEST CASE
+
+
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 1
+Enter your task: Calculus
+Enter course: Math
+Enter Month (MM): 02
+Enter Day (DD): 29
+Enter Year (YYYY): 2026
+That month has 28 days.
+Enter the day again: 28
+Enter priority Level (High, Medium, Low): High
+Task added!
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 3
+ID 1 | Calculus | Math | Due 02/28/2026 | High | Unfinished
+currently you have 0 point/points
+Mark a task completed? (1: yes, 0: no): 1
+Choose a task ID: 1
+Assignment completed! You earned 1 point.
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 3
+ID 1 | Calculus | Math | Due 02/28/2026 | High | Finished
+currently you have 1 point/points
+Mark a task completed? (1: yes, 0: no): 1
+Choose a task ID: 1
+Assignment has already been completed.
+===== TO-DO LIST =====
+1. Add Task
+2. Remove Task
+3. Complete Task
+4. Show Tasks
+5. Show Incomplete Tasks
+6. Edit Task
+7. Recommend Task
+8. View Points
+9. Exit
+Choose an action: 
